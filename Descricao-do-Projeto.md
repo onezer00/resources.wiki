@@ -1,4 +1,4 @@
-# Descrição do Projeto
+# Sobre o Projeto
 A API Resources é uma aplicação web desenvolvida utilizando o framework Django e Django REST Framework para criação, leitura, atualização e exclusão de recursos. O objetivo dessa aplicação é fornecer uma interface de programação de aplicações (API) RESTful para que outros sistemas possam integrar e utilizar os recursos disponíveis.
 
 ## Funcionalidades
