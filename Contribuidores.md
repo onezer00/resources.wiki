@@ -1,4 +1,3 @@
-<link rel="stylesheet" type="text/css" href="https://github.com/onezer00/resources/blob/main/utils/tables.css">
 Essas são as pessoas que contribuíram para este projeto:
 
 | Foto | Nome | Github |
