@@ -4,7 +4,7 @@ Bem-vindo à wiki do projeto! Aqui você encontrará informações relevantes so
 
 ## Visão Geral
 * [Descrição do projeto](https://github.com/onezer00/resources/wiki/Descricao-do-Projeto)
-* [Objetivos do projeto](https://github.com/onezer00/resources/wiki/Objetivos-do-Projeto)
+* [Objetivos do projeto](https://github.com/onezer00/resources/wiki/Objetivo-do-Projeto)
 * [Contribuidores](https://github.com/onezer00/resources/wiki/Contribuidores)
 [Licença](https://github.com/onezer00/resources/wiki/Licenca)
 ## Configuração
