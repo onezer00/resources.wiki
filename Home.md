@@ -6,7 +6,7 @@ Bem-vindo à wiki do projeto! Aqui você encontrará informações relevantes so
 * [Descrição do projeto](https://github.com/onezer00/resources/wiki/Descricao-do-Projeto)
 * [Objetivos do projeto](https://github.com/onezer00/resources/wiki/Objetivo-do-Projeto)
 * [Contribuidores](https://github.com/onezer00/resources/wiki/Contribuidores)
-[Licença](https://github.com/onezer00/resources/wiki/Licenca)
+* [Licença](https://github.com/onezer00/resources/wiki/Licenca)
 ## Configuração
 * [Instalação e configuração do ambiente de desenvolvimento](https://github.com/onezer00/resources/wiki/Configuracao)
 * [Configuração do banco de dados](https://github.com/onezer00/resources/wiki/Configuracao-do-Banco-de-Dados)
