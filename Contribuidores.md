@@ -12,4 +12,5 @@ Para adicionar sua foto, siga as etapas abaixo:
 3. Adicione uma nova linha à tabela acima, incluindo o caminho para a sua foto, seu nome e seu nome de usuário do Github.
 
 `| <img src="https://avatars.githubusercontent.com/u/id-do-user&v=4" width="50px"/> | Seu Nome | [seu-nome-no-github](https://github.com/seu-nome-no-github) |`
+
 4. Faça um pull request.
