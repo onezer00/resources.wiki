@@ -12,4 +12,5 @@ Ao implementar este projeto, o desenvolvedor poderá demonstrar suas habilidades
 * Implementação de views baseadas em classes
 * Configuração de ambiente de desenvolvimento utilizando o Poetry e/ou Pyenv
 * Utilização de ferramentas de controle de versão como Git e GitHub
+
 Este projeto pode ser utilizado como um exemplo para outros desenvolvedores, mostrando as técnicas e práticas recomendadas para implementação de projetos em Python e Django.
